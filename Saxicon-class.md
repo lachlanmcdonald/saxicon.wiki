@@ -11,14 +11,16 @@ const sax = new Saxicon(options);
 
 Initialise a new instance of the **Saxicon** class with the provided options (see following section.)
 
-### removeInsignificantWhitespace (doc)
-
-_Static_. Returns a SVG document with all insignificant (unnecessary) whitespace removed.
-
-### getXMLDeclarationString (_version_ = `'1.0'`, _encoding_ = `'utf8'`)
-
-_Static_. Returns an XML Declaration with the provided encoding and version.
-
 ### parse (_paths_)
 
 Parse an array of `paths`, returning a new **SaxiconData** instance.
+
+# Static Methods
+
+### removeInsignificantWhitespace (doc)
+
+Returns a SVG document with all insignificant (unnecessary) whitespace removed.
+
+### getXMLDeclarationString (_version_ = `'1.0'`, _encoding_ = `'utf8'`)
+
+Returns an XML Declaration with the provided encoding and version.
