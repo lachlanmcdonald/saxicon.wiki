@@ -1,4 +1,4 @@
-The **Saxicon** class is used to process SVGs.
+The **Saxicon** class is used to process SVGs and returns a **SaxiconData** class for outputting data URI's.
 
 ```js
 const saxicon = require('saxicon');
