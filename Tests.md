@@ -10,16 +10,7 @@ Before you begin, you will need both:
 * Ruby SASS — available in your test environment as `sass`
 * A wrapper around libsass (like SassC) — available in your test environment as `sassc`
 
-To update these paths, or to modify SASS engines are used, look for the `testConfig.engines` property in `package.json`. The default configuration is:
-
-```js
-"testConfig": {
-    "engines": {
-      "sassc": "sassc --style compact",
-      "Ruby": "sass --style compact --no-cache"
-    }
-}
-```
+To update these paths, or to modify SASS engines are used, modify the `testConfig.engines` property in `package.json`.
 
 # Jest
 
