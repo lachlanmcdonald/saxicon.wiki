@@ -1,4 +1,8 @@
-# Single color SVGs
+# Mixins
+
+# Usage
+
+## Single color SVGs
 
 To output a SVG in a single color, you can call the `sax` function with a single color:
 
@@ -16,7 +20,7 @@ Which will compile to:
 }
 ```
 
-# Multi-color SVGs
+## Multi-color SVGs
 
 To output a SVG in multiple colors, first you must replace the `stroke` and `fill` attributes in your SVG with a [color keyword](https://www.w3.org/TR/SVG/types.html#ColorKeywords) — i.e. `red`, `magenta`, etc. The keyword you choose are used as a reference for when you want to replace that color in your SASS.
 
@@ -55,12 +59,12 @@ $theme: ("red": #d700ee, "blue": #9600bb);
 }
 ```
 
-# Browser Support
+## Browser Support
 
 Data URI-encoded SVG files are supported in all ever-green browsers (Chrome, Firefox, Safari, and Edge) and Internet Explorer 9+.
 
 
-# Troubleshooting
+## Troubleshooting
 
 #### SVG display issues in IE
 
