@@ -24,3 +24,16 @@ Returns a SVG document with all insignificant (unnecessary) whitespace removed.
 ### getXMLDeclarationString (_version_ = `'1.0'`, _encoding_ = `'utf8'`)
 
 Returns an XML Declaration with the provided encoding and version.
+
+# Options
+
+- **replaceColors** (Boolean) When `true`, hex colors are replaced with their related color keywords where possible.
+- **restrict** (Array) Limit replacement to only those color keywords within this array. If empty, all colors are replaced.
+- **ignore** (Array) Color keywords in this array are excluded from replacement. If empty, no colors are excluded. Colors in this array take precedence over colors in the `restrict` option.
+- **removeNamespaces** (Array) Optional namespaces to remove from the `<svg>` element. `xmlns:xlink` is always removed if `xlink:href` does not appear within the SVG.
+- **removeVersion** (Boolean) When true, the `version` attribute is removed from the `<svg>` element.
+- **presentationTags** (Array) List of tags that will have their `stroke` and `fill` attributes replaced.
+- **structuralTags** (Array) List of tags which may contain a `stroke` or `fill` attribute, that are inherited, but otherwise should not have that attribute set if not already present. This configuration is mainly to handle elements such as `<g>`.
+- **ignoreTags** (Array) Tags to ignore. The tag, and and child tags, will not have their colours replaced. This configuration is mainly to handle elements such as `<mask>`.
+- **parseOptions** (Object) Parse options provided to [libxmljs](https://github.com/libxmljs/libxmljs). See [list of options.](https://github.com/libxmljs/libxmljs/blob/master/src/xml_document.cc#L275)
+- **iconName** (Function) Callback function for each input SVG. Receives the source path for the SVG as its own paramater and should return a valid [SASS string](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#sass-script-strings).
