@@ -1,5 +1,76 @@
 # Mixins
 
+### __sax__ ( $icon , $keywords... )
+
+- **$icon** ([String][sass-string]): Icon name
+- **$keywords...** Color replacements, see below
+
+Returns the specified icon, either in a single color or in multiple colors, as a data-URI. Colors are converted to a six-digit hex string (alpha is not included). Raises an error if the icon does not exist.
+
+To replace a single color:
+
+```scss
+.arrow {
+    background-image: sax(arrow, #000);
+}
+```
+
+To replace with multiple-colors:
+
+```scss
+.arrow {
+    background-image: sax(arrow, $red: #d700ee, $blue: #9600bb);
+}
+```
+
+To replace with some colors and an optional default:
+
+```scss
+.arrow {
+    background-image: sax(arrow, #000, $red: #d700ee);
+}
+```
+
+### __sax-width__ ($icon) sax-height__ ($icon)
+
+- **$icon** ([String][sass-string]): Icon name
+
+Returns the icon's width or height in pixels, as defined by the SVG's `width` and `height` attributes (or the `viewBox` attribute). This isn't guaranteed to be a whole-number if the SVG uses fractional dimensions. Raises an error if the icon does not exist.
+
+```scss
+.arrow {
+    background-size: sax-width(arrow) sax-height(arrow);
+    width: sax-width(arrow);
+    height: sax-height(arrow);
+}
+```
+
+```css
+.arrow {
+    background-size: 9px 12px;
+    width: 9px;
+    height: 12px;
+}
+```
+
+### sax-classes ($color, $prefix)
+
+- **$color** ([Color]([sass-color]))
+- **$prefix** ([String][sass-string]): Prepended to every rule. Defaults to `.icon-`.
+
+Outputs a class for every icon in the specified color. This mixin also outputs a `width`, `height` and `background-size` based on the SVG's original dimensions.
+
+```scss
+@include sax-classes(red, ".icon-red-");
+```
+
+```css
+.icon-red-up-arrow {...}
+.icon-red-left-arrow {...}
+.icon-red-down-arrow {...}
+.icon-red-right-arrow {...}
+```
+
 # Usage
 
 ## Single color SVGs
