@@ -23,3 +23,7 @@ Returns an array of all input SVG data
 ### .options
 
 Returns the options passed to Saxicon when this instance was initialised.
+
+# Data
+
+When each SVG is parsed, and object is created with the following structure. These objects are retrieved with `.data`, `.exportable` or `.errors`.
