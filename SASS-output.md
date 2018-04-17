@@ -70,7 +70,7 @@ Whilst not identical, values of `100% auto` or `auto 100%` (or absolute values i
 
 #### "Variable keyword argument map must have string keys"
 
-When using [variable arguments][sass-var-args], keys must be strings, as shown below:
+When using [variable arguments](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#variable_arguments), keys must be strings, as shown below:
 
 ```scss
 $theme: ("red": #d700ee, "blue": #9600bb);
@@ -117,4 +117,3 @@ You can also create placeholder selectors for every icon at once with the `sax-c
 ```
 
 Keep in that mind that selectors which `@extend` placeholder selectors are included in your CSS output at the location where the placeholder selector was defined. Be mindful of specificity, if you wish to change these classes later.
-
