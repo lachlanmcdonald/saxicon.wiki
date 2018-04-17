@@ -1,10 +1,10 @@
-The **SaxiconData** class is prepared by calling the `parse()` method on a **Saxicon** instance. It is used to output the provided SVGs in a number of different formats.
+The **SaxiconData** class is initialised by calling the `parse()` method on a **Saxicon** instance.
 
 # Methods
 
 ### scss ()
 
-Returns valid input SVG as SCSS.
+Returns a SASS snippet that can be used to generate colorized SVGs (with both single or multi-colored shapes) within SASS, embedded as a data-URI.
 
 # Member
 
