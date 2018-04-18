@@ -18,6 +18,8 @@ Initialise a new instance of the **Saxicon** class with the provided options (se
 
 Parsers an array of paths to SVGs, returns a new `SaxiconData` instance. Paths that do not exist, or cannot be read, will be captured as errors in the `SaxiconData` instance. Files are read synchronously.
 
+Files must be encoded with UTF-8 and byte-order-marks are removed.
+
 **Note:** At present, there is not an asynchronous version of this method.
 
 # Static Methods
