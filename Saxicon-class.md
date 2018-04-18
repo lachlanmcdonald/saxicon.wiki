@@ -1,4 +1,4 @@
-> The **Saxicon** class is used to process SVGs and returns a **SaxiconData** class for outputting data URI's.
+> The `Saxicon` class is used to process SVGs and returns a `SaxiconData` class for outputting data URI's.
 
  - [Methods](#methods)
      - [`new Saxicon()`](#new-saxicon-options--)
@@ -16,7 +16,7 @@ Initialise a new instance of the **Saxicon** class with the provided options (se
 
 ### parse (_paths_)
 
-Parse an array of `paths`, returning a new **SaxiconData** instance.
+Parsers an array of paths to SVGs, returns a new `SaxiconData` instance. Paths that do not exist, or cannot be read, will be captured as errors in the `SaxiconData` instance.
 
 # Static Methods
 
