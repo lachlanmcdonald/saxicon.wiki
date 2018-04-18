@@ -1,6 +1,16 @@
+ - [Mixins](#mixins)
+     - [sax](#sax--icon--keywords-)
+     - [sax-width sax-height](#sax-width-icon-sax-height__-icon)
+     - [sax-classes](#sax-classes-color-prefix)
+ - [Usage](#usage)
+   - [Single color SVGs](#single-color-svgs)
+   - [Multi-color SVGs](#multi-color-svgs)
+   - [Browser Support](#browser-support)
+   - [Troubleshooting](#troubleshooting)
+
 # Mixins
 
-### __sax__ ( $icon , $keywords... )
+### sax ( $icon , $keywords... )
 
 - **$icon** ([String][sass-string]): Icon name
 - **$keywords...** Color replacements, see below
@@ -31,7 +41,7 @@ To replace with some colors and an optional default:
 }
 ```
 
-### __sax-width__ ($icon) sax-height__ ($icon)
+### sax-width ($icon) sax-height ($icon)
 
 - **$icon** ([String][sass-string]): Icon name
 
