@@ -1,6 +1,6 @@
  - [Mixins](#mixins)
      - [sax](#sax--icon--keywords-)
-     - [sax-width sax-height](#sax-width-icon-sax-height-icon)
+     - [sax-width & sax-height](#sax-width-icon-sax-height-icon)
      - [sax-classes](#sax-classes-color-prefix)
  - [Usage](#usage)
    - [Single color SVGs](#single-color-svgs)
