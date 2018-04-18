@@ -41,7 +41,9 @@ Returns an XML Declaration with the provided encoding and version.
 - **ignore** (Array)  
   Color keywords in this array are excluded from replacement. If empty, no colors are excluded. Colors in this array take precedence over colors in the `restrict` option.
 - **iconName** (Function)  
-  Callback function for each input SVG. Receives the source path for the SVG as its own paramater and should return a valid [SASS string](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#sass-script-strings).
+  Callback function used to generate icon names from the source SVG filenames.  
+  By default, each icon will be named after the original filename without its extension. i.e. `arrow-left.svg` becomes `arrow-left`.  
+  Function receives the filename as its only argument and should return the icon's name as a valid [SASS string](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#sass-script-strings).
 
 Advanced options:
 
