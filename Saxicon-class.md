@@ -2,7 +2,7 @@
 
  - [Methods](#methods)
      - [`new Saxicon()`](#new-saxicon-options--)
-     - [`parse()`](#parse-paths)
+     - [`parseSync()`](#parsesync-paths)
  - [Static Methods](#static-methods)
      - [`removeInsignificantWhitespace()`](#removeinsignificantwhitespace-doc)
      - [`getXMLDeclarationString()`](#getxmldeclarationstring-version--10-encoding--utf8)
@@ -14,9 +14,11 @@
 
 Initialise a new instance of the **Saxicon** class with the provided options (see following section.)
 
-### parse (_paths_)
+### parseSync (_paths_)
 
-Parsers an array of paths to SVGs, returns a new `SaxiconData` instance. Paths that do not exist, or cannot be read, will be captured as errors in the `SaxiconData` instance.
+Parsers an array of paths to SVGs, returns a new `SaxiconData` instance. Paths that do not exist, or cannot be read, will be captured as errors in the `SaxiconData` instance. Files are read synchronously.
+
+**Note:** At present, there is not an asynchronous version of this method.
 
 # Static Methods
 
