@@ -1,11 +1,11 @@
 > The **Saxicon** class is used to process SVGs and returns a **SaxiconData** class for outputting data URI's.
 
  - [Methods](#methods)
-     - [new Saxicon (options = {})](#new-saxicon-options--)
-     - [parse (paths)](#parse-paths)
+     - [new Saxicon ()](#new-saxicon-options--)
+     - [parse ()](#parse-paths)
  - [Static Methods](#static-methods)
-     - [removeInsignificantWhitespace (doc)](#removeinsignificantwhitespace-doc)
-     - [getXMLDeclarationString (version = '1.0', encoding = 'utf8')](#getxmldeclarationstring-version--10-encoding--utf8)
+     - [removeInsignificantWhitespace ()](#removeinsignificantwhitespace-doc)
+     - [getXMLDeclarationString ()](#getxmldeclarationstring-version--10-encoding--utf8)
  - [Options](#options)
 
 # Methods
