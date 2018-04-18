@@ -1,3 +1,5 @@
+> This documentation concerns SCSS the output of the `SaxiconData.scss()` method, and how to use it to embed SVGs within your stylesheets.
+
  - [Mixins](#mixins)
      - [sax](#sax--icon--keywords-)
      - [sax-width & sax-height](#sax-width-icon-sax-height-icon)
