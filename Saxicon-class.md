@@ -4,7 +4,7 @@
      - [`new Saxicon()`](#new-saxicon-options--)
      - [`parseSync()`](#parsesync-paths)
  - [Static Methods](#static-methods)
-     - [`removeInsignificantWhitespace()`](#removeinsignificantwhitespace-doc)
+     - [`removeWhitespace()`](#removewhitespace-doc)
      - [`getXMLDeclarationString()`](#getxmldeclarationstring-version--10-encoding--utf8)
  - [Options](#options)
 
@@ -24,9 +24,9 @@ Files must be encoded with UTF-8 and byte-order-marks are removed.
 
 # Static Methods
 
-### removeInsignificantWhitespace (doc)
+### removeWhitespace (doc)
 
-Returns a SVG document with all insignificant (unnecessary) whitespace removed.
+Returns a SVG document with all insignificant whitespace removed.
 
 ### getXMLDeclarationString (_version_ = `'1.0'`, _encoding_ = `'utf8'`)
 
