@@ -5,7 +5,7 @@
  - [Usage](#usage)
    - [Single color SVGs](#single-color-svgs)
    - [Multi-color SVGs](#multi-color-svgs)
-   - [Browser Support](#browser-support)
+   - [Browser support](#browser-support)
    - [Troubleshooting](#troubleshooting)
 
 # Mixins
@@ -140,7 +140,7 @@ $theme: ("red": #d700ee, "blue": #9600bb);
 }
 ```
 
-## Browser Support
+## Browser support
 
 Data URI-encoded SVG files are supported in all ever-green browsers (Chrome, Firefox, Safari, and Edge) and Internet Explorer 9+.
 
