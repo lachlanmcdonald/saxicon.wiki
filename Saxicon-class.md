@@ -1,6 +1,5 @@
-The **Saxicon** class is used to process SVGs and returns a **SaxiconData** class for outputting data URI's.
+> The **Saxicon** class is used to process SVGs and returns a **SaxiconData** class for outputting data URI's.
 
- - [Example](#example)
  - [Methods](#methods)
      - [new Saxicon (options = {})](#new-saxicon-options--)
      - [parse (paths)](#parse-paths)
@@ -8,13 +7,6 @@ The **Saxicon** class is used to process SVGs and returns a **SaxiconData** clas
      - [removeInsignificantWhitespace (doc)](#removeinsignificantwhitespace-doc)
      - [getXMLDeclarationString (version = '1.0', encoding = 'utf8')](#getxmldeclarationstring-version--10-encoding--utf8)
  - [Options](#options)
-
-# Example
-
-```js
-const saxicon = require('saxicon');
-const sax = new Saxicon(options);
-```
 
 # Methods
 
