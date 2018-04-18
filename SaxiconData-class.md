@@ -4,7 +4,7 @@ The **SaxiconData** class is initialised by calling the `parse()` method on a **
 
 ### scss ()
 
-Returns a SASS snippet that can be used to generate colorized SVGs (with both single or multi-colored shapes) within SASS, embedded as a data-URI.
+Returns a SASS snippet that can be used to generate colorized SVGs (with both single or multi-colored shapes) within SASS, embedded as a data-URI. See [SCSS Output](https://github.com/lachlanmcdonald/saxicon/wiki/SCSS-output).
 
 # Member
 
