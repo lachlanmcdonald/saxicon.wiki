@@ -28,10 +28,6 @@ Files must be encoded with UTF-8 and byte-order-marks are removed.
 
 Returns a SVG document with all insignificant whitespace removed.
 
-### getXMLDeclarationString (_version_ = `'1.0'`, _encoding_ = `'utf8'`)
-
-Returns an XML Declaration with the provided encoding and version.
-
 # Options
 
 - **replaceColors** (Boolean)  
@@ -47,8 +43,6 @@ Returns an XML Declaration with the provided encoding and version.
 
 Advanced options:
 
-- **removeNamespaces** (Array)  
-  Optional namespaces to remove from the `<svg>` element. `xmlns:xlink` is always removed if `xlink:href` does not appear within the SVG.
 - **removeVersion** (Boolean)  
   When true, the `version` attribute is removed from the `<svg>` element.
 - **presentationTags** (Array)  
