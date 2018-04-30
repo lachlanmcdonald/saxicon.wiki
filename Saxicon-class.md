@@ -5,7 +5,6 @@
      - [`parseSync()`](#parsesync-paths)
  - [Static Methods](#static-methods)
      - [`removeWhitespace()`](#removewhitespace-doc)
-     - [`getXMLDeclarationString()`](#getxmldeclarationstring-version--10-encoding--utf8)
  - [Options](#options)
 
 # Methods
