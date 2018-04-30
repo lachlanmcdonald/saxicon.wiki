@@ -9,6 +9,7 @@
    - [Multi-color SVGs](#multi-color-svgs)
    - [Browser support](#browser-support)
    - [Troubleshooting](#troubleshooting)
+ - [Examples](#examples)
 
 # Mixins
 
@@ -204,3 +205,54 @@ You can also create placeholder selectors for every icon at once with the `sax-c
 ```
 
 Keep in that mind that selectors which `@extend` placeholder selectors are included in your CSS output at the location where the placeholder selector was defined. Be mindful of specificity, if you wish to change these classes later.
+
+# Examples
+
+```js
+const { Saxicon } = require('saxicon');
+
+// Initialise a new Saxicon instance
+const sax = new Saxicon();
+
+// Parse SVG files
+const result = sax.parseSync([
+    'path/to/icon1.svg',
+    'path/to/icon2.svg',
+    'path/to/icon3.svg',
+]);
+
+// Write SCSS to file
+fs.writeFile('saxicon.scss', result.scss(), (err) => {
+    if (err) {
+        throw new Error(err);
+    }
+});
+```
+
+Then in your SCSS:
+
+```scss
+.icon1 {
+    background-image: sax(icon1, #F00);
+    width: sax-width(icon1);
+	height: sax-height(icon1);
+	
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+```
+
+Will compile to:
+
+```css
+.icon1 {
+    background-image: url("data:image/svg+xml,...");
+    width: 123px;
+    height: 123px;
+    
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+```
