@@ -233,13 +233,13 @@ Then in your SCSS:
 
 ```scss
 .icon1 {
-    background-image: sax(icon1, #F00);
-    width: sax-width(icon1);
+	background-image: sax(icon1, #F00);
+	width: sax-width(icon1);
 	height: sax-height(icon1);
 	
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-size: cover;
 }
 ```
 
@@ -247,12 +247,12 @@ Will compile to:
 
 ```css
 .icon1 {
-    background-image: url("data:image/svg+xml,...");
-    width: 123px;
-    height: 123px;
+	background-image: url("data:image/svg+xml,...");
+	width: 123px;
+	height: 123px;
     
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-size: cover;
 }
 ```
