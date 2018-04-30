@@ -23,11 +23,11 @@ Returns an array for each input SVG that encountered errors when parsed.
 
 ### .exportable
 
-Returns an array for each input SVG that was parsed without errors (although warnings may still be present).
+Returns an array for each input SVG that was parsed without errors.
 
 ### .data
 
-Returns an array of all input SVG data
+Returns an array of all input SVG data.
 
 ### .options
 
