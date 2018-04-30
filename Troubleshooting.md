@@ -1,8 +1,10 @@
  - [Browser support](#browser-support)
  - [Troubleshooting](#troubleshooting)
    - [General](#general)
+       - [SVG display issues in IE](#svg-display-issues-in-ie)
    - [SCSS](#scss)
-
+       - ["Variable keyword argument map must have string keys"](#variable-keyword-argument-map-must-have-string-keys)
+       - [Reducing redundancy in generated CSS](#reducing-redundancy-in-generated-css)
 # Browser support
 
 Data URI-encoded SVG files are supported in all ever-green browsers (Chrome, Firefox, Safari, and Edge) and Internet Explorer 9+.
