@@ -1,7 +1,7 @@
  - [Browser support](#browser-support)
  - [Troubleshooting](#troubleshooting)
    - [General](#general)
-   - [SASS](#sass)
+   - [SCSS](#scss)
 
 # Browser support
 
@@ -17,7 +17,7 @@ SVGs, when resized using `background-size` sometimes clip beyond the element's b
 
 Whilst not identical, values of `100% auto` or `auto 100%` (or absolute values in pixels) should to fix these display issues.
 
-## SASS
+## SCSS
 
 #### "Variable keyword argument map must have string keys"
 
