@@ -13,7 +13,9 @@
 
 ### scss ()
 
-Returns a SASS snippet that can be used to generate colorized SVGs (with both single or multi-colored shapes) within SASS, embedded as a data-URI. See [SCSS Output](https://github.com/lachlanmcdonald/saxicon/wiki/SCSS-output).
+Returns a SASS snippet that can be used to generate colorized SVGs (with both single or multi-colored shapes) within SASS, embedded as a data-URI.
+
+See [SCSS](https://github.com/lachlanmcdonald/saxicon/wiki/SCSS) for usage.
 
 # Members
 
@@ -35,21 +37,32 @@ Returns the options passed to Saxicon when this instance was initialised.
 
 # Data
 
-When each SVG is parsed, and object is created with the following structure. These objects are retrieved with `.data`, `.exportable` or `.errors`.
+When each SVG is parsed, and object is created with the following structure. These objects are retrieved by accessing the `.data`, `.exportable` or `.errors` members on a `SaxiconData` instance.
 
-All parsed SVGs will contain the following keys, even when an unrecoverable error occurs during parsing:
+All parsed SVGs will contain the following keys:
 
-- `errors`
-- `path`
+- **path**  
+  Path to the parsed SVG.
+- **errors**  
+  An array of errors encountered whilst parsing.
 
-A successfully parsed SVG will contain the following keys:
+In addition, a successfully parsed SVG will contain the following keys:
 
-- `iconName`
-- `components`
-- `path`
-- `warnings`
-- `width`
-- `height`
+- **iconName**  
+  The icon name as returned by the `iconName` callback.
+- **components**  
+  An array of raw data, split by color keyword. This array can be joined to retrieve the complete SVG string.
+- **width**  
+  SVG width, as authored.
+- **height**  
+  SVG height, as authored.
+
+**Notes:**
+
+- If no errors are encountered, `errors` will be empty.
+- `width` and `height` may be `null` if the SVG did not contain a `width` and `height` or `viewBox` attributes.
+
+**Sample:**
 
 ```js
 {
@@ -60,7 +73,6 @@ A successfully parsed SVG will contain the following keys:
     ],
     iconName: "black1",
     path: "svgs/basic/black1.svg",
-    warnings: [],
     errors: [],
     width: 134,
     height: 134
