@@ -1,5 +1,3 @@
-# SCSS
-
 ```js
 const { Saxicon } = require('saxicon');
 
