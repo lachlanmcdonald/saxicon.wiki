@@ -1,4 +1,4 @@
-* [Getting Started](https://github.com/lachlanmcdonald/saxicon/wiki/Getting-Started)
+* [Home](https://github.com/lachlanmcdonald/saxicon/wiki/)
 * [Examples](https://github.com/lachlanmcdonald/saxicon/wiki/Examples)
 * Classes
   * [Saxicon class](https://github.com/lachlanmcdonald/saxicon/wiki/Saxicon-class)
