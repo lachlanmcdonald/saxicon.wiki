@@ -2,7 +2,7 @@
 
  - [Methods](#methods)
      - [`scss ()`](#scss-)
- - [Member](#member)
+ - [Members](#members)
      - [.errors](#errors)
      - [.exportable](#exportable)
      - [.data](#data)
@@ -15,7 +15,7 @@
 
 Returns a SASS snippet that can be used to generate colorized SVGs (with both single or multi-colored shapes) within SASS, embedded as a data-URI. See [SCSS Output](https://github.com/lachlanmcdonald/saxicon/wiki/SCSS-output).
 
-# Member
+# Members
 
 ### .errors
 
