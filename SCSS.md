@@ -144,7 +144,7 @@ $theme: ("red": #d700ee, "blue": #9600bb);
 
 # Troubleshooting
 
-
+See [Troubleshooting](https://github.com/lachlanmcdonald/saxicon/wiki/Troubleshooting)
 
 # Examples
 
