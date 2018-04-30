@@ -50,5 +50,3 @@ Advanced options:
   List of tags which may contain a `stroke` or `fill` attribute, that are inherited, but otherwise should not have that attribute set if not already present. This option is mainly to handle elements such as `<g>`.
 - **ignoreTags** (Array)  
   Tags to ignore. These tags, and their child tags, will not have their colours replaced (essentially skipped). This option is mainly to handle elements such as `<mask>`.
-- **parseOptions** (Object)  
-  Parse options provided to [libxmljs](https://github.com/libxmljs/libxmljs). See [list of options.](https://github.com/libxmljs/libxmljs/blob/master/src/xml_document.cc#L275)
