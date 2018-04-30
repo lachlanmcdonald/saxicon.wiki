@@ -1,5 +1,6 @@
 * [Home](https://github.com/lachlanmcdonald/saxicon/wiki/)
-* [Examples](https://github.com/lachlanmcdonald/saxicon/wiki/Examples)
+* Examples
+  * [SCSS](https://github.com/lachlanmcdonald/saxicon/wiki/Example---SASS)
 * Classes
   * [Saxicon class](https://github.com/lachlanmcdonald/saxicon/wiki/Saxicon-class)
   * [SaxiconData class](https://github.com/lachlanmcdonald/saxicon/wiki/SaxiconData-class)
