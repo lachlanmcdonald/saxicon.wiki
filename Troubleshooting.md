@@ -4,7 +4,7 @@ Data URI-encoded SVG files are supported in all ever-green browsers (Chrome, Fir
 
 # Troubleshooting
 
-## In browsers
+## General
 
 #### SVG display issues in IE
 
@@ -16,13 +16,11 @@ Whilst not identical, values of `100% auto` or `auto 100%` (or absolute values i
 
 #### "Variable keyword argument map must have string keys"
 
-When using [variable arguments](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#variable_arguments), keys must be strings, as shown below:
+When using [variable arguments](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#variable_arguments), keys must be strings, as shown below. With [certain versions of libsass](https://github.com/sass/libsass/issues/2352), you may recieve a `Segmentation fault: 11` error instead of the above error message.
 
 ```scss
 $theme: ("red": #d700ee, "blue": #9600bb);
 ```
-
-With [certain versions of libsass](https://github.com/sass/libsass/issues/2352), you may recieve a `Segmentation fault: 11` error instead of the above error message.
 
 #### Reducing redundancy in generated CSS
 
