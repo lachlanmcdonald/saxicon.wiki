@@ -1,3 +1,8 @@
+ - [Browser support](#browser-support)
+ - [Troubleshooting](#troubleshooting)
+   - [General](#general)
+   - [SASS](#sass)
+
 # Browser support
 
 Data URI-encoded SVG files are supported in all ever-green browsers (Chrome, Firefox, Safari, and Edge) and Internet Explorer 9+.
