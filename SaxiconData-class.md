@@ -1,4 +1,4 @@
-> The **SaxiconData** class is initialised by calling the `parse()` method on a **Saxicon** instance.
+> The `SaxiconData` class is initialised by calling the `parse()` method on a `Saxicon` instance.
 
  - [Methods](#methods)
      - [`scss ()`](#scss-)
