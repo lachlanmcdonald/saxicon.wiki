@@ -1,3 +1,5 @@
+# Documentation
+
 * [Home](https://github.com/lachlanmcdonald/saxicon/wiki/)
 * [Examples](https://github.com/lachlanmcdonald/saxicon/wiki/Examples)
 * Classes
