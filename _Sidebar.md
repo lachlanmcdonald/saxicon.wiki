@@ -5,4 +5,5 @@
 * Usage & Examples
   * [SCSS](https://github.com/lachlanmcdonald/saxicon/wiki/SCSS)
 * [Tests](https://github.com/lachlanmcdonald/saxicon/wiki/Tests)
-* [Rationate](https://github.com/lachlanmcdonald/saxicon/wiki/Rationale)
+* [Rationale](https://github.com/lachlanmcdonald/saxicon/wiki/Rationale)
+* [Licence](https://github.com/lachlanmcdonald/saxicon/blob/master/LICENSE)
