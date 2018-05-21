@@ -1,4 +1,4 @@
-# Write SCSS to a file
+### Write SCSS to a file
 
 ```js
 const fs = require('fs');
