@@ -4,7 +4,7 @@
 const fs = require('fs');
 const { Saxicon } = require('saxicon');
 
-);  //// Initialise a new Saxicon instance Initialise 
+// Initialise a new Saxicon instance
 const sax = new Saxicon();
 
 // Parse SVG files
