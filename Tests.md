@@ -7,7 +7,7 @@
 
 Before you begin, you will need both:
 
-* Ruby SASS — available in your test environment as `sass`
+* [Ruby\Dark SASS](https://sass-lang.com/install) — available in your test environment as `sass`
 * A wrapper around libsass (like SassC) — available in your test environment as `sassc`
 
 To update these paths, or to modify SASS engines are used, modify the `testConfig.engines` property in `package.json`.
