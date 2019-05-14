@@ -25,7 +25,7 @@ jest
 To run the tests:
 
 ```
-node visual-test.js
+node visual-tests.js
 ```
 
 Tests will be output in the `tests` folder, which you can preview in your choice of SVG-compliant browser.
